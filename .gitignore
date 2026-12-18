@@ -1,0 +1,22 @@
+# Python & environments
+__pycache__/
+*.py[cod]
+.venv/
+venv/
+.env
+.env.*
+
+# Jupyter
+.ipynb_checkpoints/
+
+# Large datasets, model weights, and runtime logs
+*.jsonl
+*.safetensors
+*.bin
+*.pt
+*.zip
+models/
+datasets/
+wandb/
+nohup.out
+locust_results.html
